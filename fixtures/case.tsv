@@ -1,0 +1,32 @@
+# Tab-separated lab contract; times are local minutes in HH:MM format.
+technician T-ADA 09:00
+technician T-BEN 09:00
+technician T-CAI 09:00
+booking T-ADA BOOK-01 09:00 09:30
+booking T-CAI BOOK-02 09:00 09:30
+absence T-BEN 09:00 11:00
+spare SEAL-KIT 1
+job WO-101 SITE-1 09:00 13:00 30 -
+job WO-102 SITE-2 09:00 13:00 30 -
+job WO-103 SITE-3 09:00 13:00 30 SEAL-KIT
+job WO-104 SITE-4 09:00 13:00 30 -
+job WO-105 SITE-5 09:00 13:00 30 -
+job WO-106 SITE-6 11:10 12:30 30 -
+travel T-ADA SITE-1 5
+travel T-ADA SITE-2 10
+travel T-ADA SITE-3 5
+travel T-ADA SITE-4 15
+travel T-ADA SITE-5 10
+travel T-ADA SITE-6 40
+travel T-BEN SITE-1 10
+travel T-BEN SITE-2 10
+travel T-BEN SITE-3 10
+travel T-BEN SITE-4 10
+travel T-BEN SITE-5 10
+travel T-BEN SITE-6 10
+travel T-CAI SITE-1 8
+travel T-CAI SITE-2 5
+travel T-CAI SITE-3 12
+travel T-CAI SITE-4 5
+travel T-CAI SITE-5 10
+travel T-CAI SITE-6 40

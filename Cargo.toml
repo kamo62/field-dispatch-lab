@@ -1,0 +1,8 @@
+[package]
+name = "field-dispatch-lab"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Offline field dispatch starter using synthetic Dataverse-shaped data"
+
+[dependencies]

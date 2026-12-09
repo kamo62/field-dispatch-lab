@@ -1,0 +1,99 @@
+{
+  "_fixture_boundary": {
+    "envelope": "illustrative teaching wrapper; not an OData response field",
+    "api_version": "v9.2",
+    "synthetic_values": true,
+    "documented_fields": [
+      "msdyn_workorderid",
+      "msdyn_name",
+      "bookableresourcebookingid",
+      "starttime",
+      "endtime",
+      "resource",
+      "msdyn_productinventoryid",
+      "msdyn_qtyavailable",
+      "msdyn_product",
+      "msdyn_warehouse",
+      "bookableresourceid",
+      "name"
+    ],
+    "illustrative_fields": [
+      "fixedTravelMinutes",
+      "absenceWindow",
+      "jobWindow",
+      "spareNeed",
+      "scheduleResult"
+    ]
+  },
+  "route_examples": [
+    "/api/data/v9.2/msdyn_workorders?$select=msdyn_workorderid,msdyn_name",
+    "/api/data/v9.2/bookableresourcebookings?$select=bookableresourcebookingid,starttime,endtime,resource",
+    "/api/data/v9.2/msdyn_productinventories?$select=msdyn_productinventoryid,msdyn_name,msdyn_qtyavailable,msdyn_product,msdyn_warehouse",
+    "/api/data/v9.2/bookableresources?$select=bookableresourceid,name"
+  ],
+  "synthetic_rows": {
+    "msdyn_workorders": [
+      {
+        "msdyn_workorderid": "00000000-0000-4000-8000-000000000101",
+        "msdyn_name": "WO-101"
+      },
+      {
+        "msdyn_workorderid": "00000000-0000-4000-8000-000000000102",
+        "msdyn_name": "WO-102"
+      },
+      {
+        "msdyn_workorderid": "00000000-0000-4000-8000-000000000103",
+        "msdyn_name": "WO-103"
+      },
+      {
+        "msdyn_workorderid": "00000000-0000-4000-8000-000000000104",
+        "msdyn_name": "WO-104"
+      },
+      {
+        "msdyn_workorderid": "00000000-0000-4000-8000-000000000105",
+        "msdyn_name": "WO-105"
+      },
+      {
+        "msdyn_workorderid": "00000000-0000-4000-8000-000000000106",
+        "msdyn_name": "WO-106"
+      }
+    ],
+    "bookableresourcebookings": [
+      {
+        "bookableresourcebookingid": "00000000-0000-4000-8000-000000000201",
+        "starttime": "2026-12-09T09:00:00+02:00",
+        "endtime": "2026-12-09T09:30:00+02:00",
+        "resource": "T-ADA"
+      },
+      {
+        "bookableresourcebookingid": "00000000-0000-4000-8000-000000000202",
+        "starttime": "2026-12-09T09:00:00+02:00",
+        "endtime": "2026-12-09T09:30:00+02:00",
+        "resource": "T-CAI"
+      }
+    ],
+    "msdyn_productinventories": [
+      {
+        "msdyn_productinventoryid": "00000000-0000-4000-8000-000000000301",
+        "msdyn_name": "SEAL-KIT depot stock",
+        "msdyn_qtyavailable": 1,
+        "msdyn_product": "SEAL-KIT",
+        "msdyn_warehouse": "DEPOT-1"
+      }
+    ],
+    "bookableresources": [
+      {
+        "bookableresourceid": "00000000-0000-4000-8000-000000000401",
+        "name": "T-ADA"
+      },
+      {
+        "bookableresourceid": "00000000-0000-4000-8000-000000000402",
+        "name": "T-BEN"
+      },
+      {
+        "bookableresourceid": "00000000-0000-4000-8000-000000000403",
+        "name": "T-CAI"
+      }
+    ]
+  }
+}
